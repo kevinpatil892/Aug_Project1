@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SuiteChrome]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.project.utilitypackage.Listener_class"/>
+  </listeners>
+  <test thread-count="5" parallel="classes" name="Testchrome(failed)" verbose="0">
+    <classes>
+      <class name="com.project.testclass.TC03_singleitemadd">
+        <methods>
+          <include name="setupmethod"/>
+          <include name="singleitemmethod"/>
+          <include name="tear_method"/>
+          <include name="setup_method"/>
+          <include name="teardownmethod"/>
+        </methods>
+      </class> <!-- com.project.testclass.TC03_singleitemadd -->
+      <class name="com.project.testclass.TC02_aboutfunctionality">
+        <methods>
+          <include name="setupmethod"/>
+          <include name="tear_method"/>
+          <include name="setup_method"/>
+          <include name="aboutmethod"/>
+          <include name="teardownmethod"/>
+        </methods>
+      </class> <!-- com.project.testclass.TC02_aboutfunctionality -->
+    </classes>
+  </test> <!-- Testchrome(failed) -->
+</suite> <!-- Failed suite [SuiteChrome] -->
